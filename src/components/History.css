@@ -1,0 +1,141 @@
+.history-section {
+  margin-top: 20px;
+  background: #3d5264;
+  padding: 15px;
+  border-radius: 10px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.history-header h3 {
+  color: #4ecb71;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.history-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.toggle-history-btn {
+  background: #4ecb71;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 35px;
+}
+
+.toggle-history-btn:hover {
+  background: #3eb861;
+  transform: translateY(-1px);
+}
+
+.toggle-history-btn.collapsed {
+  transform: rotate(-90deg);
+}
+
+.clear-history-btn {
+  background: #4ecb71;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.clear-history-btn:hover {
+  background: #3eb861;
+  transform: translateY(-1px);
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 120px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  opacity: 1;
+  padding-right: 5px;
+}
+
+/* Estilos del scrollbar para Webkit (Chrome, Safari, Edge) */
+.history-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.history-list::-webkit-scrollbar-track {
+  background: #2b3e4f;
+  border-radius: 10px;
+}
+
+.history-list::-webkit-scrollbar-thumb {
+  background: #4ecb71;
+  border-radius: 10px;
+}
+
+.history-list::-webkit-scrollbar-thumb:hover {
+  background: #3eb861;
+}
+
+/* Estilos del scrollbar para Firefox */
+.history-list {
+  scrollbar-width: thin;
+  scrollbar-color: #4ecb71 #2b3e4f;
+}
+
+.history-list.collapsed {
+  max-height: 0;
+  opacity: 0;
+  margin: 0;
+}
+
+.history-empty {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  margin: 10px 0;
+}
+
+.history-item {
+  background: #4a5f6f;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.history-item:hover {
+  background: #5a6f7f;
+  transform: translateX(5px);
+}
+
+.history-operation {
+  color: #d0d0d0;
+  font-size: 0.9rem;
+}
+
+.history-result {
+  color: #4ecb71;
+  font-weight: bold;
+  font-size: 1rem;
+}

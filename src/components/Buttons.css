@@ -1,0 +1,78 @@
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  padding: 15px;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-number {
+  background: #4a5f6f;
+  color: white;
+}
+
+.btn-number:hover {
+  background: #5a6f7f;
+}
+
+.btn-operator {
+  background: #4ecb71;
+  color: white;
+}
+
+.btn-operator:hover {
+  background: #3eb861;
+}
+
+.btn-function {
+  background: #4ecb71;
+  color: white;
+}
+
+.btn-function:hover {
+  background: #3eb861;
+}
+
+.btn-equals {
+  background: #4ecb71;
+  color: white;
+}
+
+.btn-equals:hover {
+  background: #3eb861;
+}
+
+.btn-equals-span {
+  grid-row: span 2;
+}
+
+.btn-zero-span {
+  grid-column: span 2;
+}
+
+@media (max-width: 480px) {
+  .btn {
+    padding: 15px;
+    font-size: 1.2rem;
+  }
+}
